@@ -5,7 +5,7 @@ Drives a real 1/10-scale RC car from ROS 2. A custom `ros2_control` hardware int
 **Stack:** ROS 2 · ros2_control · micro-ROS (PlatformIO, ESP32) · C++ · Python · NVIDIA Jetson Orin Nano
 
 ## Signal path
-[Signal path from /cmd_vel down to physical actuation](https://github.com/surajrvind/Hardware-Interface/blob/main/assets/Square_control.png?raw=true)
+![Signal path from /cmd_vel down to physical actuation](https://github.com/surajrvind/Hardware-Interface/blob/main/assets/Square_control.png?raw=true)
 
 ## What's in here
 
